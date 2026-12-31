@@ -1,0 +1,14 @@
+null missing 0
+(92, 140) family
+axes        190
+bat         974
+damage      748
+nulls       342
+topology    324
+Name: p, dtype: int64 family
+axes          3
+bat         285
+damage        9
+nulls        14
+topology     21
+dtype: int64

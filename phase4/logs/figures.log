@@ -1,0 +1,37 @@
+feature
+200_rank_h1_p90       0.132235
+200_rank_h1_total     0.131446
+200_rank_h1_median    0.130754
+clustering           -0.130503
+200_log_h1_p90        0.129683
+Name: PC1, dtype: float64
+feature
+h1_count              0.173632
+200_log_h1_count      0.173632
+200_rank_h1_count     0.173632
+300_rank_h1_total     0.164088
+200_log_h1_entropy    0.163372
+Name: PC2, dtype: float64
+         feature      beta     lower     upper  q_phase4
+2657     lambda2 -1.202840 -3.509576  1.103895  0.691380
+2669  random_auc -1.068946 -3.057039  0.919146  0.681969
+2670  attack_gap  1.005518 -1.124635  3.135671  0.732455
+                 feature      beta  q_phase4
+425   100_log_h1_entropy -0.916698  0.488679
+489  100_rank_h1_entropy -0.639255  0.717244
+553   200_log_h1_entropy -0.871921  0.625827
+617  200_rank_h1_entropy -0.620259  0.807975
+681   300_log_h1_entropy -1.594908  0.097922
+745  300_rank_h1_entropy -2.864940  0.001563
+trait
+BMR_O2           0.004946
+Chiroptera       0.097077
+metabolic_W      0.001563
+temperature_K    0.042756
+Name: q_phase4, dtype: float64
+key                    92
+eff_auc_edge_random    92
+eff_auc_edge_target    92
+eff_auc_node_random    92
+eff_auc_node_target    92
+dtype: int64

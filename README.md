@@ -69,3 +69,6 @@ Please cite the original MaMI dataset and AnAge source according to their offici
 - Species overlap between MaMI and each AnAge variable is not yet known.
 - MaMI contains 225 scans, including repeated scans, for 124 species; scans are not independent species-level observations.
 - The MaMI parcels are data-driven connectivity parcels, not universally named anatomical regions.
+
+## Phase 4 · Deep Discovery
+[Results](phase4/report.md) · [Methods](phase4/README.md) · [Findings ledger](docs/RESEARCH_FINDINGS.md) · [Manifest](phase4/manifest.json)

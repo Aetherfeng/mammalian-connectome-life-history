@@ -70,3 +70,28 @@ These judgments interpret existing results. They add no tests or changes to the 
 ## Follow-up record
 
 Keep additional nonlinear and interaction rows, including nulls, in all_tests.csv under their exact trait, feature, method and variant identifiers. Add a dated entry for each new candidate when interpreting it. Record inconclusive and contrary findings alongside supportive evidence. Strong confirmation requires independent external data. The current external coverage gap is documented in external_screen.csv.
+
+## 2026-12-31 · Phase 4 follow-up
+
+[Report](../phase4/report.md) and [all regression estimates](../phase4/summary/models.csv). The following grades concern the named observations. Strong external confirmation remains open. Keep F02, F03 and F05–F07 active with their previous diagnostics.
+
+### F01 update · Weight budget
+Evidence grade — Preliminary statistical support for measurement dependence. Scientific interest — High. Same 43 species, rank H1 maximum versus metabolism changed from −3.10 to +1.41 after thinning to 4000 units. Both signs persist after quality adjustment. Publication readiness — a within-data methods observation only. Sampling, ties and biological differences in density compete. Test a dose series using reprocessed tractograms.
+
+### F04 update · Bat segregation
+Evidence grade — Exploratory observation. Scientific interest — High. Seven of eight remain together after thresholding, yet joint residualization disperses them. Spectral connectivity and random attack AUC distinguish the eight from the other seven. Full phylogenetic intervals span zero. Publication readiness — descriptive partition only. Test matched resolution and density separately across independent acquisitions.
+
+### F08 · H1 entropy and metabolic scaling
+Evidence grade — Preliminary statistical support. Scientific interest — High. Six negative slopes across two filtrations and three scales share animals. At 300 nodes rank entropy beta −2.86, global q 0.0016, N 43. Temperature beta +0.50, N 57. Publication readiness — exploratory conditional association. Open intervals, temperature measurement conditions and size collinearity may explain it. Compare uncensored finite intervals and matched budgets by clade.
+
+### F09 · Excess transitivity
+Evidence grade — Preliminary statistical support. Scientific interest — High. Metabolic rate and degree-null transitivity Z, N 46, beta 3.10, strict subset 0.33. Publication readiness — report attenuation. Compare chain lengths, spatial nulls and common-species contrasts before invoking wiring constraints.
+
+### F10 · Damage response
+Evidence grade — Strong statistical support for within-sample directional consistency only. Scientific interest — High. Across 92 species targeted node removal reduced efficiency AUC relative to random in 92, targeted edges in 49. Publication readiness — simulated perturbation only. Compare bridge targeting with endpoint degree, more random runs and finer steps. Weaning mass half-loss signal (36 taxa) remains exploratory given steep attenuation under strict matching.
+
+### F11 · Latent axes
+Evidence grade — Preliminary statistical support for reproducibility of two axes. Scientific interest — Medium. Loading congruence medians 0.983 and 0.963. Publication readiness — descriptive axes. Repeated topology descriptors and resolution may dominate. Reweight families and bootstrap orders. Nocturnality on less stable PC4 remains exploratory given within-route q 0.374.
+
+### F12 · Incremental prediction
+Evidence grade — Currently unsupported for general improvement. Scientific interest — High. Across 11 targets, gains depended on split design. For 46 metabolic records order-held-out baseline R² was 0.970. Social group gains concentrated in primates and pooled R² remained negative. Publication readiness — internal benchmark. Test repeated partitions, order-balanced loss and independent scans.

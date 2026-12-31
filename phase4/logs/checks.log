@@ -1,0 +1,17 @@
+       trait                 feature  n   size  min_delete  max_delete  plus_quality_density  strict_species
+ metabolic_W              100_common 43 -1.216      -1.985       1.905                -0.979           2.036
+ metabolic_W              200_common 43 -3.104      -3.983      -1.198                -2.583          -1.668
+ metabolic_W              300_common 43  1.217       0.595       1.631                 0.937           1.307
+ metabolic_W             thin_common 43  1.408       0.007       1.751                 1.336           0.664
+ metabolic_W   Z_degree_transitivity 46  3.103       0.440       3.897                 2.756           0.332
+ metabolic_W     300_rank_h1_entropy 43 -2.865      -3.286      -1.323                -2.851          -1.911
+      BMR_O2              100_common 31 -1.216      -1.513       2.065                -0.634           1.113
+      BMR_O2              200_common 31 -2.648      -3.467      -0.470                -2.087          -1.583
+      BMR_O2              300_common 31  0.791       0.211       1.119                 0.770           0.718
+      BMR_O2             thin_common 31  0.794      -0.693       1.363                 0.292          -0.075
+  Chiroptera                 lambda2 92 -1.551      -1.784      -1.325                -1.203          -1.433
+  Chiroptera              random_auc 92 -1.736      -2.078      -1.521                -1.069          -1.386
+  Chiroptera     Z_degree_clustering 92 -0.043      -0.212       0.208                 0.447          -0.364
+  Chiroptera              attack_gap 92  1.785       1.549       2.028                 1.006           1.422
+weaning_mass    eff_half_node_random 36 -5.132      -6.466      -1.854                -4.472          -1.446
+  home_range second_peak_edge_target 55 -1.635      -1.746      -0.918                -1.479          -0.306

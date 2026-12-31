@@ -39,3 +39,6 @@ User ZIP confirms Build 15. Actual nonblank rows 4645, identical lines to mirror
 
 ## 2026-12-31 — Discovery rules and findings ledger
 Updated AGENTS.md, charter and workflow. Opened RESEARCH_FINDINGS.md with provisional F01–F07 assessments from existing outputs. Verified the gestation contrast counts against atlas.csv. No models rerun. Pending checks include metabolic collinearity and filtration, strict-match composition, deer leverage, bat clustering after acquisition controls, sparse habitat levels, gestation overlap and lifespan across trees. External confirmation remains open without blocking exploratory retention.
+
+## 2026-12-31 — Phase 4
+A–F executed. See phase4/README.md, report.md, manifest.json and logs. 67500 random networks, 1314 filtration runs, 2250 thin replicates, 37800 damage rows, 2578 regression tests and 88 nested scores verified. Phase 3 retained. Corrected pandas order encoding before the successful CV run and separated resolution-specific missingness in bat models. No external validation. Next investigate matched budgets, alternative bridge attacks, phylogenetic tree uncertainty and order-blocked replication. F01 and F04 updated, F08–12 added.

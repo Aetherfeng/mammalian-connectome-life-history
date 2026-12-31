@@ -67,3 +67,5 @@ AnAge Build 15 official ZIP supplied locally, 169150 bytes, 4645 nonblank data r
 
 ## Phase 3 sources
 Pinned files and verification in scripts/atlas_sources.py and local results/phase3/manifest.json. PHYLACINE 1.2 repository archive commit 2fb87f0b994ee82daa6691931f15971535322a2e, PanTHERIA WR05 from pedroj/Megafauna, AnimalTraits standardized observations (original mass units only for brain), Nations et al. Extant_Master.csv. Sources and scientific limitations are listed in docs/PHASE3_REPORT.md. Dryad API 401 for Burger file 94072 and Figshare 403 for COMBINE, both excluded. AnimalTraits and PanTHERIA used instead. Raw and individual derived data remain local.
+
+Phase 4 uses only existing local matrices, Phase 2 covariance and Phase 3 tables. See phase4/manifest.json for input hashes and phase4/README.md for regeneration.

@@ -35,3 +35,6 @@ User expanded exploration across life history, physiology, ecology and clades. R
 
 ## D-008 — Scientific discovery principle, 2026-12-31
 Accepted by user instruction. Apply AGENTS.md to all phases. Grade statistical support and scientific interest separately, and state publication readiness independently. Retain nulls, sensitivity changes, distinctive clusters and nonlinear or interaction hypotheses. Investigate competing explanations and preserve updates in RESEARCH_FINDINGS.md. Existing test families and external confirmation requirements remain unchanged.
+
+## D-009 — Phase 4 Deep Discovery
+Separate exploratory family from Phase 3. All six routes retained. See phase4/README.md for methods. Post hoc weight thinning and influence checks are diagnostics. Do not interpret unequal edge budgets as pure resolution effects or predictive fold gains as external confirmation. Public outputs restricted to code, aggregate results, logs and manifest. Keep raw inputs and detailed tables local.
