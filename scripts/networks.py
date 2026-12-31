@@ -7,11 +7,12 @@ from scipy.stats import rankdata
 O=Path('results/phase2/verified')
 A=Path('data/processed/audit')
 seed=20261231
-def extract(pair):
+def extract(pair,cutoff=0):
     i,name=pair
     rng=np.random.default_rng(seed+i)
     with zipfile.ZipFile('data/raw/mami_data.zip') as z:
         w=np.load(io.BytesIO(z.read('data/connectivity/mami/conn_100/'+name+'.npy'))).astype(float)
+    w[w<=cutoff]=0
     np.fill_diagonal(w,0)
     assert w.shape==(200,200) and np.array_equal(w,w.T) and w.min()>=0
     a=np.ascontiguousarray(w>0,dtype=float)
@@ -23,6 +24,8 @@ def extract(pair):
     r=dict(Filename=name,density=a.mean()*200/199,efficiency=(1/paths).sum()/39800,
            path_length=paths.mean(),reachable=len(paths)/39800,clustering=nx.average_clustering(g),
            lambda2=eig[1],lambda_max=eig[-1],spectral_entropy=-sum(p*np.log(p))/np.log(200))
+    edges=w[w>0]
+    r['edge_cv']=edges.std()/edges.mean()
     for typ,v in [('degree',a.sum(1)),('strength',w.sum(1))]:
         r.update({typ+'_mean':v.mean(),typ+'_sd':v.std(),typ+'_max':v.max()})
         for q in [10,50,90]:r[typ+str(q)]=np.percentile(v,q)
@@ -80,4 +83,5 @@ if __name__=='__main__':
     for name,tables in [('scan_robustness',b),('scan_betti',t),('nodes_spectrum',n)]:
         pd.concat(tables).to_csv(O/(name+'.csv'),index=False)
     pd.DataFrame(r).to_csv(O/'metrics.csv',index=False)
+
 
