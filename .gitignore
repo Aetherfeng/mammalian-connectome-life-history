@@ -1,0 +1,29 @@
+# Raw and intermediate data
+data/raw/
+data/interim/
+data/processed/
+
+# Generated outputs
+results/*
+!results/.gitkeep
+figures/*
+!figures/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
