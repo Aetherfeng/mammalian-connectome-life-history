@@ -33,6 +33,12 @@ H2. Some associations remain after controlling for body/brain size and phylogeny
 H3. Network robustness profiles may contain information not captured by static global graph metrics.
 H4. Higher-order topology may add reproducible information beyond conventional graph metrics, but novelty must be evaluated against the 2026 MaMI TDA dataset and related publications.
 
+## Expanded discovery scope
+
+The project is not restricted to longevity. Phase 3 will systematically evaluate candidate associations across four biological domains: (1) life history and ageing, (2) physiology and metabolism, (3) ecology and behavior, and (4) taxonomy/evolutionary context. Candidate sources include AnAge, EltonTraits and PanTHERIA, subject to field-definition, licensing, taxonomic matching and coverage audits. See [BROAD_DISCOVERY_PLAN.md](BROAD_DISCOVERY_PLAN.md) for the full trait-feature matrix and statistical workflow.
+
+The discovery screen must retain null results and report variable-specific N, effect sizes, uncertainty and multiple-testing correction. Exploratory screens must be distinguished from confirmatory hypotheses. Coverage and measurement quality are part of prioritization; a high unadjusted correlation alone is not sufficient.
+
 ## Analysis hierarchy
 1. Data audit and descriptive analysis.
 2. Reproduction of selected published MaMI network metrics.
