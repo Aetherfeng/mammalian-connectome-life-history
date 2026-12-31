@@ -2,7 +2,7 @@
 
 Cross-species analysis of mammalian structural brain networks and their associations with longevity, ageing, metabolism, body size, and ecological/life-history traits.
 
-**Status:** project setup / data audit. No scientific results have been generated yet.
+**Status:** Phase 2 exploratory analysis completed; Phase 3 broad discovery planned. Initial results are exploratory and require further scientific audit.
 
 ## Research idea
 
@@ -23,6 +23,17 @@ Do not commit downloaded raw datasets unless redistribution is explicitly permit
 ## Protected project scope
 
 Read [AGENTS.md](AGENTS.md) and [Project Charter](docs/PROJECT_CHARTER.md) before making changes. Scope reductions require a documented decision; they must never happen silently.
+
+## Current data status
+
+The latest local audit and Phase 2 run are documented in [docs/PROGRESS.md](docs/PROGRESS.md) and [docs/PHASE2.md](docs/PHASE2.md). Current provisional analysis cohort: 89 species with lifespan data and 45 with metabolism data; 225 scans were processed. These counts are specific to the documented crosswalk and must be rechecked when taxonomy or source versions change. The current Phase 2 screen did not produce a primary PGLS association surviving BH correction.
+
+## Research roadmap
+
+- Phase 1: data audit, species crosswalk and provenance.
+- Phase 2: baseline connectome features, longevity/metabolism associations, phylogenetic models, robustness and TDA.
+- Phase 2 audit: test filtration choices, attack endpoints, scan reliability and phylogenetic-tree uncertainty.
+- Phase 3: broad discovery across life history, physiology, ecology and evolution. See [docs/BROAD_DISCOVERY_PLAN.md](docs/BROAD_DISCOVERY_PLAN.md).
 
 ## Initial workflow
 
