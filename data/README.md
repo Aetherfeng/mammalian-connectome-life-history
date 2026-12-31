@@ -61,3 +61,6 @@ Run python scripts/audit.py from the root with numpy and pandas. It retrieves mi
 - HAGR ageing-map ZIP 151620 bytes SHA256 9f7b97f96fd7e1fecb852fe22f28e2418b220f7ff1f8038b066ca8ad7e54c48f. Embedded release.html states Build 14. 4219 parsed records. Never join releases on HAGRID.
 
 Local data/processed/audit contains inputs.json (members and hashes), run.json (versions, N), scans.csv (Filename join of info and extra_info, BR and SNR as supplied), matrix_qc.csv (k is folder suffix, nodes=2k), list_only.csv, dictionaries (original field names with units), mammals, crosswalk (one row per Name), exclusions (lifespan endpoint), species (one per key, groups lists all labels, other group fields show first row only), missing flags, comparisons and counts. Use scans and crosswalk for replication counts. Adult weight is distinct from Body mass in the metabolic fields. No imputation. No random steps.
+
+## Phase 2 local inputs
+AnAge Build 15 official ZIP supplied locally, 169150 bytes, 4645 nonblank data rows, 1349 mammals. Exact TSV line agreement with the pinned mirror. See docs/PHASE2.md for checksums and the Upham NDexp MCC tree source. Zenodo 23338764 metadata used for structural TDA baseline scope only.
