@@ -53,3 +53,11 @@ sha256sum data/raw/anage_dataset.zip
 
 ## 4. Important cohort facts
 MaMI v3 describes 124 mammalian species and 225 scans including replicas. Do not treat 225 scans as 225 independent species.
+
+## Phase 1 inventory, 2026-12-31
+Run python scripts/audit.py from the root with numpy and pandas. It retrieves missing audit inputs and checks pinned hashes. Retry python scripts/download_data.py for the current official ZIP first, then rerun the audit to add official outputs. Inspect release.html before assigning a build. Keep all data local per D-004 and HAGR conditions.
+- MaMI v3 data.zip 5957909 bytes SHA256 2fe007a7af5e3fa88b21dad8ff89ca76bffff8dd09a20719c9cb3d7ef5c06328
+- AnAge provisional TSV 786146 bytes SHA256 98867969fbd4d0bed6bab415c2715bb19079dbd7f92bdc26e5961856aa1c1519. Source URLs in scripts/audit.py. Same bytes at danielquinterovall/longevity-vertebrates@801d6ef5e2d0d5bb871359cc3b539e94fe8580ad/anage_data.txt. Same lines at eslamhussienabuelella/anage-lifespan-eda@b8352cb46becc1624478cee44053a123f6db7b2d/data/anage_data.txt. 4645 parsed records, 1349 Mammalia. Highest ID 4671 does not establish version.
+- HAGR ageing-map ZIP 151620 bytes SHA256 9f7b97f96fd7e1fecb852fe22f28e2418b220f7ff1f8038b066ca8ad7e54c48f. Embedded release.html states Build 14. 4219 parsed records. Never join releases on HAGRID.
+
+Local data/processed/audit contains inputs.json (members and hashes), run.json (versions, N), scans.csv (Filename join of info and extra_info, BR and SNR as supplied), matrix_qc.csv (k is folder suffix, nodes=2k), list_only.csv, dictionaries (original field names with units), mammals, crosswalk (one row per Name), exclusions (lifespan endpoint), species (one per key, groups lists all labels, other group fields show first row only), missing flags, comparisons and counts. Use scans and crosswalk for replication counts. Adult weight is distinct from Body mass in the metabolic fields. No imputation. No random steps.

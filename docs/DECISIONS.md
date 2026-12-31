@@ -21,3 +21,6 @@ Record consequential methodological and scope decisions here. Do not silently ch
 ## D-004 — Raw data distribution
 - Status: accepted
 - Decision: raw archives remain local and git-ignored; repository contains scripts, metadata, checksums, and citations unless redistribution terms explicitly permit more.
+
+## D-005 — Provisional coverage rules, pending review
+Count unique lower-case genus and epithet pairs. Collapse subspecies for coverage only. Preserve all labels, including domestic and wild forms, for later sensitivity analysis. Use info.csv and expand list1.csv genus initials by Name. Flag incompatible keys, plus Colobus and Mara where text conflicts. Single-source keys include spelling issues such as Dego. No fuzzy matches. Secondary counts require two supporting tables (both) or at least one scan linked at all resolutions (all_k). Neither rule changes the charter. Quality sensitivity requires acceptable or high AnAge data quality, without certifying trait validity. Revisit conflicts using original specimen records and documented synonyms. Verify domestic forms before assigning species traits.
