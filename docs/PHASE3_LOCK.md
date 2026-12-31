@@ -1,0 +1,17 @@
+# Phase 3 Broad Discovery — analysis lock v1, 2026-12-31
+
+Written before inspecting Phase 3 associations. Phase 2 results are known. This is exploratory, not prospective confirmation. No causal or coevolutionary mechanism inference. All inputs and rules in docs/PROJECT_CHARTER.md and D-005 retained. Primary pool is the same 92 exact unique keys with no lifespan requirement. Preserve the other scans and labels. No fuzzy matches or imputation.
+
+## Trait families (all available cases)
+1. AnAge female and male maturity, gestation, weaning age, litter size and frequency, interval, birth and weaning mass, growth, maximum lifespan, IMR, MRDT.
+2. AnAge adult mass, metabolic measurement mass, metabolic rate W, temperature K. PanTHERIA basal rate mL O2/h. AnimalTraits median brain g using original g or mg only, and brain g divided by AnAge adult g. MaMI BR and BR/adult mass (volume index).
+3. PanTHERIA herbivore, omnivore, carnivore indicators, diet breadth, habitat breadth, above-ground indicator, diurnal and nocturnal indicators, social group size, home range and population density. PHYLACINE plant percentage (reported species only), terrestrial, aerial, marine, freshwater. Explicit arboreal vs ground if independently documented, else missing. No captivity proxy for domesticity.
+4. AnAge order indicators for each order with >=10 keys, Rodentia vs Carnivora only. Domestic vs wild only paired Dog/Wolf, Porcine/Wild Boar, Rabbit/Wild Rabbit, descriptive if sparse.
+   
+## Features and models
+Use density and edge-weight CV; efficiency and path length; clustering and binary/weighted modularity; degree mean/SD/max/CV and strength mean/SD/max/CV; normalized Laplacian lambda2, maximum and entropy; H0 finite total and maximum, H1 count/total/maximum/observed total, sampled beta0 integral and beta1 peak; targeted/random AUC and gap. Degree mean is an explicit density duplicate. All 225 scans receive features. Alternative network drops weights <=1 and recomputes all. No selecting definitions by result.
+
+Per pair use two-sided Spearman, OLS and fixed Brownian PGLS on the Phase 2 tree. Network is response, trait predictor throughout. Log positive continuous traits except temperature, use raw percentages and 0/1 indicators. Standardize continuous predictor and response, not indicator. Adjust log adult mass and log BR except omit own variable and for the volume ratio omit BR. Skip N<15, group sizes <5, constants, rank deficiency. Keep reasons. PGLS sensitivity sets separately require both MaMI tables, median aggregation, alternative network. Same baseline filters. Include full exclusion sets. One BH correction over every estimable p across all methods including follow-ups; separately primary PGLS and method by trait family by network family BH. Threshold 0.05. Record unsuccessful tests.
+
+## Additional screens
+PGLS standardized quadratic term per continuous trait and primate × continuous trait interaction with main effects, N>=30, >=8 per stratum for interactions. Ward k=3 descriptive clustering on standardized features (omit mean degree duplicate), PCA and order profiles. For five lowest primary PGLS p-values irrespective of significance, leave one order out with restandardization, record slopes only. No held-out or external claim from same scans. Independent replication requires external comparable matrices with >=15 exact complete taxa (binary groups >=5), non-overlapping scans, compatible preprocessing and same direction with Holm correction over five. Document coverage failure. Seed 20261231. No scope reduction.
