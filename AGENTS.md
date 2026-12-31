@@ -15,7 +15,34 @@ The project is exploratory but must remain scientifically auditable. Do not sile
 7. Do not upload third-party raw datasets to GitHub unless their license and redistribution terms explicitly permit it. Prefer download scripts, checksums, provenance metadata, and small derived examples where permitted.
 8. Never fabricate missing values, taxonomic matches, scan metadata, citations, or results.
 
+## Scientific Discovery Principle — Do Not Confuse Uncertainty with Worthlessness
+
+This exploratory comparative neuroscience project seeks to discover, characterize and explain potentially meaningful biological patterns. For every candidate, make three independent judgments in the [research findings ledger](docs/RESEARCH_FINDINGS.md).
+
+1. **Statistical support.** How strongly does the current dataset support the specific observation or association?
+2. **Scientific interest.** What biological, methodological or evolutionary question does it raise?
+3. **Publication readiness.** What precise manuscript claim can the evidence defend today? What would a stronger claim require?
+
+Assign both grades separately and explain each in words.
+
+- **A. Evidence grade** — Strong statistical support / Preliminary statistical support / Exploratory observation / Currently unsupported.
+- **B. Scientific-interest grade** — High / Medium / Low.
+
+High scientific interest can coexist with preliminary or absent statistical support. Publication readiness requires its own statement. Never derive one judgment mechanically from another.
+
+### Mandatory rules
+
+- Failure to pass global FDR never automatically implies low scientific interest. Report the full multiplicity context and preserve null findings.
+- A change under sensitivity analysis triggers an investigation. Compare the affected estimates, populations and assumptions. Investigate influential species, taxonomic composition, measurement quality, scan resolution, covariate collinearity, model specification and alternative biological explanations. Record what each check shows, including unresolved questions. Merely calling the result unstable is insufficient.
+- Investigate clusters enriched for a distinctive taxonomic group even when technical confounding remains plausible. Examine biological and acquisition explanations side by side.
+- Retain nonlinear effects and interactions as candidate hypotheses. Report sample sizes by stratum or predictor level, leverage, range overlap and sparse regions.
+- Require external validation for strong confirmatory claims. Keep exploratory observations eligible for investigation without it.
+- Never present correlated indicators, overlapping cohorts or repeated scans as independent replications.
+- Never silently discard a candidate. Preserve evidence, uncertainty, alternative explanations and the next discriminating experiment in the ledger. Append dated revisions with reasons when assessments change. Keep the full test record alongside the ledger.
+
 ## Required workflow
+- At session start, read the project charter, decisions, progress, workflow and research findings ledger under docs/. Before closing an analysis, update the ledger for every new or changed candidate.
+
 - Inspect the actual files and record their schemas before writing analysis code.
 - Maintain a data inventory and provenance record in `data/README.md`.
 - Preserve raw data unchanged; derived data go to ignored `data/processed/` or `results/`.

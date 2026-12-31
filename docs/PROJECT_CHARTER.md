@@ -6,6 +6,9 @@ Mammalian Connectome Organization and Life-History Traits
 ## Main research question
 Across mammalian species represented in MaMI, are structural connectome organization features associated with longevity and other life-history traits after accounting for body/brain size, phylogenetic relatedness, data quality, and repeated scans?
 
+## Scientific discovery
+Discover, characterize and explain potentially meaningful patterns across species. Follow the [Scientific Discovery Principle](../AGENTS.md#scientific-discovery-principle--do-not-confuse-uncertainty-with-worthlessness). Assess evidence, scientific interest and publication readiness independently. Preserve null results, competing explanations and unresolved candidates in the [research findings ledger](RESEARCH_FINDINGS.md). Require external validation before strong confirmatory claims.
+
 ## Research dimensions to preserve
 - Longevity and ageing (maximum recorded lifespan, ageing-rate variables where available)
 - Body size and brain size
