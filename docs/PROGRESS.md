@@ -30,3 +30,16 @@ User ZIP confirms Build 15. Actual nonblank rows 4645, identical lines to mirror
 - Eight requested feature dimensions, curves and 51 association rows saved in results/phase2/verified. See docs/PHASE2.md. All efficiencies and H1 counts independently recomputed. Initial layout-dependent shortest-path error resolved by contiguous arrays and Dijkstra.
 - Lifespan versus H1 total rho -0.552, adjusted PGLS beta -0.207, P 0.121. No primary PGLS test survived BH (minimum q 0.371). Density sensitivity also negative for discovery. Exploratory only.
 - Next evaluate posterior trees, scan reliability and acquisition confounding, review 29 labels and quantitatively align structural TDA baseline. Preserve ecological and other charter dimensions.
+
+
+## 2026-12-31 — Phase 3 broad-discovery direction approved
+- [x] Defined expanded scope across life history/ageing, physiology/metabolism, ecology/behavior and evolutionary context.
+- [x] Defined candidate external sources: AnAge, EltonTraits and PanTHERIA, subject to provenance and coverage audit.
+- [x] Specified a trait-by-feature discovery matrix, variable-specific N reporting, model diagnostics and multiple-testing rules.
+- [ ] Complete Phase 2 audit: TDA filtration, robustness endpoints, scan reliability, posterior-tree sensitivity.
+- [ ] Build trait_inventory.csv and feature_dictionary.csv.
+- [ ] Match added trait sources against the frozen MaMI species crosswalk and publish coverage_report.md.
+- [ ] Run broad discovery matrix only after trait definitions and test families are recorded.
+- [ ] Publish complete null and positive results with diagnostics; do not select only significant pairs.
+
+See docs/BROAD_DISCOVERY_PLAN.md. No new Phase 3 data or results are claimed by this planning commit.
